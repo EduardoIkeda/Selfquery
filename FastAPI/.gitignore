@@ -1,0 +1,66 @@
+# IDEs e Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ambientes Virtuais Python
+.venv*/
+venv*/
+env*/
+ENV*/
+virtual_environment/
+
+# Variáveis de Ambiente
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Diretórios do Projeto
+imagens/*
+!imagens/.gitkeep
+semantic_indexes/*

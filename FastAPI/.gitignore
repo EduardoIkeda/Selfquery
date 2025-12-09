@@ -59,8 +59,3 @@ htmlcov/
 
 # Logs
 *.log
-
-# Diretórios do Projeto
-imagens/*
-!imagens/.gitkeep
-semantic_indexes/*

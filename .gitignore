@@ -1,1 +1,25 @@
 .vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+*.crt
+*.p12
+credentials.json
+secrets.json
+
+# Database
+*.db
+*.sqlite*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
